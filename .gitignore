@@ -9,7 +9,13 @@ node_modules/
 # Training datasets (local only — not needed on Render)
 # Runtime classify uses Frontend/*/models/barong_model.keras instead.
 Backend/dataset/
+dataset/
 ml/data/
+# App dataset junctions / local image folders (keep .gitkeep only)
+Frontend/src/customer/datasets/**
+Frontend/src/owner/datasets/**
+!Frontend/src/customer/datasets/.gitkeep
+!Frontend/src/owner/datasets/.gitkeep
 
 # Local training artifacts / old model backups (keep Frontend/*/models/*.keras tracked)
 ml/models/backups/
